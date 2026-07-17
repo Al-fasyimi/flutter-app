@@ -1,0 +1,148 @@
+import '../models/alat_camping.dart';
+
+class DummyData {
+  static List<Kategori> kategoriList = [
+    Kategori(id: 'semua', nama: 'Semua', icon: '🏕️', gambarUrl: ''),
+    Kategori(id: 'tenda', nama: 'Tenda', icon: '⛺', gambarUrl: ''),
+    Kategori(id: 'carrier', nama: 'Carrier', icon: '🎒', gambarUrl: ''),
+    Kategori(id: 'tidur', nama: 'Tidur', icon: '🛏️', gambarUrl: ''),
+    Kategori(id: 'masak', nama: 'Masak', icon: '🍳', gambarUrl: ''),
+    Kategori(id: 'penerangan', nama: 'Lampu', icon: '🔦', gambarUrl: ''),
+    Kategori(id: 'furniture', nama: 'Meja Kursi', icon: '🪑', gambarUrl: ''),
+    Kategori(id: 'paket', nama: 'Paket Hemat', icon: '🎁', gambarUrl: ''),
+  ];
+
+  static List<AlatCamping> alatList = [
+    AlatCamping(
+      id: '1',
+      nama: 'Tenda Dome Kapasitas 4 Orang - Waterproof',
+      kategori: 'tenda',
+      deskripsi: 'Tenda dome premium tahan air, mudah dipasang hanya 10 menit. Cocok untuk keluarga atau 4 orang pendaki. Ventilasi baik dan sudah termasuk footprint.',
+      hargaPerHari: 60000,
+      rating: 4.9,
+      totalUlasan: 234,
+      stok: 12,
+      gambar: [
+        'https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=800',
+        'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800',
+      ],
+      fitur: ['Waterproof 3000mm', 'Kapasitas 4 Orang', 'Berat 3.2kg', 'Pasang 10 Menit'],
+      spesifikasi: 'Dimensi: 210x210x130cm | Material: Polyester 190T | Frame: Fiber 8.5mm',
+      isFavorit: true,
+    ),
+    AlatCamping(
+      id: '2',
+      nama: 'Carrier Gunung 60L - Arei Consina',
+      kategori: 'carrier',
+      deskripsi: 'Tas carrier 60L torso adjustable, dengan raincover, nyaman untuk ekspedisi 3-4 hari. Backsystem empuk.',
+      hargaPerHari: 35000,
+      rating: 4.8,
+      totalUlasan: 189,
+      stok: 20,
+      gambar: [
+        'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800',
+        'https://images.unsplash.com/photo-1501554728187-ce583db33af7?w=800',
+      ],
+      fitur: ['60 Liter', 'Raincover Included', 'Torso Adjustable', 'Air Flow System'],
+      spesifikasi: 'Kapasitas: 60L | Bahan: Cordura | Berat: 1.8kg',
+    ),
+    AlatCamping(
+      id: '3',
+      nama: 'Sleeping Bag Polar - Hangat -5°C',
+      kategori: 'tidur',
+      deskripsi: 'Sleeping bag tebal hangat untuk suhu dingin gunung, bisa disambung jadi double. Bahan halus tidak gatal.',
+      hargaPerHari: 20000,
+      rating: 4.7,
+      totalUlasan: 156,
+      stok: 30,
+      gambar: [
+        'https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=800',
+      ],
+      fitur: ['Hangat -5°C', 'Bisa Double', 'Bahan Polar', 'Berat 1.1kg'],
+      spesifikasi: 'Ukuran: 210x75cm | Isi: Polar Fleece 300gsm',
+    ),
+    AlatCamping(
+      id: '4',
+      nama: 'Kompor Portable + Gas + Nesting',
+      kategori: 'masak',
+      deskripsi: 'Paket komplit kompor kotak, 1 gas kaleng, dan nesting 2 susun. Siap masak cantik di gunung.',
+      hargaPerHari: 25000,
+      rating: 4.9,
+      totalUlasan: 310,
+      stok: 25,
+      gambar: [
+        'https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=800',
+        'https://images.unsplash.com/photo-1487730116645-74489c95b41b?w=800',
+      ],
+      fitur: ['Kompor Windproof', 'Gas 230gr', 'Nesting 2pcs', 'Tas Jaring'],
+      spesifikasi: 'Kompor: 360g High Power | Nesting: Aluminium',
+    ),
+    AlatCamping(
+      id: '5',
+      nama: 'Lampu Tenda LED Rechargeable 200 Lumens',
+      kategori: 'penerangan',
+      deskripsi: 'Lampu tenda gantung bisa powerbank, 3 mode cahaya, tahan 20 jam. Serbaguna untuk camp.',
+      hargaPerHari: 10000,
+      rating: 4.8,
+      totalUlasan: 98,
+      stok: 40,
+      gambar: [
+        'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800',
+      ],
+      fitur: ['200 Lumens', 'Powerbank 3600mAh', '3 Mode', 'Magnet Hook'],
+      spesifikasi: 'Baterai: Li-ion 3600mAh | Charge: USB-C',
+    ),
+    AlatCamping(
+      id: '6',
+      nama: 'Paket Hemat Lengkap 2 Orang (PANGGUBAN)',
+      kategori: 'paket',
+      deskripsi: 'PAKET BEST SELLER AL FASYIMI! Sudah dapat Tenda 4P, Matras 2, Sleeping Bag 2, Kompor + Gas, Nesting, Lampu. Tinggal bawa baju aja!',
+      hargaPerHari: 120000,
+      hargaPaketAsli: 175000,
+      rating: 5.0,
+      totalUlasan: 452,
+      stok: 8,
+      isPaket: true,
+      gambar: [
+        'https://images.unsplash.com/photo-1496545672447-f699b503d270?w=800',
+        'https://images.unsplash.com/photo-1445308394109-4ec2920988b5?w=800',
+      ],
+      fitur: ['Untuk 2 Orang', 'Hemat 30%', 'Siap Berangkat', 'Gratis Antar Batam'],
+      spesifikasi: 'Isi 8 item lengkap | Cocok pemula',
+      isFavorit: true,
+    ),
+    AlatCamping(
+      id: '7',
+      nama: 'Kursi Lipat Gunung + Meja Lipat Kayu',
+      kategori: 'furniture',
+      deskripsi: 'Set kursi dan meja lipat portable buat ngopi senja aesthetic. Kuat sampai 100kg.',
+      hargaPerHari: 25000,
+      rating: 4.6,
+      totalUlasan: 76,
+      stok: 15,
+      gambar: [
+        'https://images.unsplash.com/photo-1532339142463-fd0a8979791a?w=800',
+      ],
+      fitur: ['Bahan Oxford 600D', 'Frame Besi', 'Hanya 2.5kg', 'Tas Jinjing'],
+      spesifikasi: 'Kursi: 50x50x65cm | Meja: 56x40cm',
+    ),
+    AlatCamping(
+      id: '8',
+      nama: 'Matras Gulung Aluminium Foil',
+      kategori: 'tidur',
+      deskripsi: 'Matras tidur tipis anti dingin tanah, wajib punya.',
+      hargaPerHari: 5000,
+      rating: 4.5,
+      totalUlasan: 210,
+      stok: 50,
+      gambar: [
+        'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800',
+      ],
+      fitur: ['Anti Air', 'Anti Dingin', 'Ringan', 'Gulung Kecil'],
+      spesifikasi: '180x50cm | Bahan EVA + Aluminium Foil',
+    ),
+  ];
+
+  static List<AlatCamping> get paketHemat => alatList.where((e) => e.isPaket).toList();
+  static List<AlatCamping> get populer => alatList.where((e) => e.rating >= 4.8).toList();
+}
